@@ -1,6 +1,6 @@
 # deploy-files
 
-Public file repository used by TUC Technologies IT to distribute files for automated deployment.
+Public file repository used by TUC Technologies to distribute files for automated deployment.
 
 ## Purpose
 
